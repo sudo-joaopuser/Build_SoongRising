@@ -876,7 +876,7 @@ func metalavaCmd(ctx android.ModuleContext, rule *android.RuleBuilder, srcs andr
 	if rule.IsHighMem() {
 		cmd.Flag("-J-Xmx8G")
 	} else {
-		cmd.Flag("-J-Xmx4G")
+		cmd.Flag("-J-Xmx6114m")
 	}
 
 	cmd.FlagWithArg("--java-source ", params.javaVersion.String()).
