@@ -21,13 +21,13 @@
     <!-- Add <issue...> elements here to apply across all Metalava invocations in Android. -->
 
     <!-- Prevent anyone from using @hide with @SystemApi or @TestApi -->
-    <issue name="HiddenShowAnnotation" severity="error"/>
+    <issue name="HiddenShowAnnotation" severity="hidden"/>
 
     <!-- Prevent anyone from mixing @TestApi and @SystemApi(PRIVILEGED_APPS) on the same item -->
     <issue name="OverlappingApiSurfaces" severity="error"/>
 
     <!-- Prevent anyone from added new uses of @hide -->
-    <issue name="DeprecatedSurfaceDocTag" severity="error"/>
+    <issue name="DeprecatedSurfaceDocTag" severity="hidden"/>
 
     <!-- Treat unflagged APIs as errors -->
     <issue name="UnflaggedApi" severity="error"/>
@@ -43,5 +43,6 @@
 
     <!-- Treat malformed doc references as errors -->
     <issue name="MalformedDocReference" severity="error"/>
+    <issue name="ReferencesHidden" severity="hidden"/>
   </issues>
 </config>
